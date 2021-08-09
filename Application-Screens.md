@@ -1,12 +1,11 @@
 # Main screen (All Shopping Lists)
-![](https://i.imgur.com/72vWCQG.jpg)
-
+<img src="https://i.imgur.com/72vWCQG.jpg" alt="" width="250" height="500">
 
 # New shopping list Screen
-![](https://i.imgur.com/zznwZzL.jpg)
+<img src="https://i.imgur.com/zznwZzL.jpg" alt="" width="250" height="500">
 
 # Items inside of a shopping list
-![](https://i.imgur.com/XwdWQD9.jpg)
+<img src="https://i.imgur.com/XwdWQD9.jpg" alt="" width="250" height="500">
 
 # Adding a new item
-![](https://i.imgur.com/p4Ub9Cg.jpg)
+<img src="https://i.imgur.com/p4Ub9Cg.jpg" alt="" width="250" height="500">
